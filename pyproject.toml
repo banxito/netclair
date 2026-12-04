@@ -1,0 +1,30 @@
+[project]
+name = "netclair"
+version = "0.1.0"
+description = "Diagnostic réseau en langage clair : « internet ne marche pas » → pourquoi, et quoi faire."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "banxito" }]
+requires-python = ">=3.11"
+dependencies = [
+    "dnspython>=2.9.2",
+    "rich>=15.0.0",
+]
+keywords = ["network", "diagnostic", "dns", "captive-portal", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Natural Language :: French",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Networking",
+]
+
+[project.urls]
+Repository = "https://github.com/banxito/netclair"
+Issues = "https://github.com/banxito/netclair/issues"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
