@@ -49,5 +49,5 @@ strict = true
 files = ["src", "tests"]
 
 [tool.pytest.ini_options]
-testpaths = ["test"]
-addpots = "--cov=netclair.core --cov-report=term-missing --cov-fail-under=80"
+testpaths = ["tests"]
+addopts = "--cov=netclair.core --cov-report=term-missing --cov-fail-under=80"
